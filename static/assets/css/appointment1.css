@@ -1,0 +1,56 @@
+.registration-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(0, 128, 0, 0.568);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.registration-form p:last-child {
+    margin-bottom: 0;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 10px 20px; /* Adjusts the space between rows */
+    /* color: white; */
+}
+td {
+  padding: 5px;
+  /* color: white; */
+}
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="date"], input[type="file"], textarea, select {
+  width: 100%;
+  padding: 5px;
+  /* color: white; */
+}
+input[type="checkbox"], input[type="radio"] {
+  transform: scale(1.2);
+}
+input[type="submit"], input[type="reset"] {
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+h1{
+    color: white;
+}
+
+
+/* Style for the "Book Appointment" button */
+input[type="submit"] {
+  background-color: green; /* Initial background color */
+  padding: 10px 20px; /* Padding for the button */
+  border: none; /* Remove border */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor on hover */
+  font-size: 16px; /* Font size */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transition for hover effects */
+}
+
+/* Hover effect for the button */
+input[type="submit"]:hover {
+  background-color: darkgreen; /* Darker green on hover */
+  transform: scale(1.05); /* Slightly enlarge the button */
+  
+}
